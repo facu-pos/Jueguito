@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ravioles 2027 - San Martín de los Andes</title>
+    <meta name="description" content="Vendemos ravioles caseros para financiar nuestro viaje a Europa 2027" />
+    <link rel="stylesheet" href="./styles/styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="./assets/alarcoin.png" alt="Logo de Ravioles 2027" class="logo" />
+            <h1>Ravioles 2027</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#recetas">Nuestras recetas</a></li>
+                <li><a href="#tabla-productos">Productos</a></li>
+                <li><a href="#comprar">Comprar</a></li>
+                <li><a href="https://mercadolibre.com.ar" target="_blank">Tienda Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section class="hero" id="hero">
+            <h2>Bienvenidos a Ravioles 2027</h2>
+            <p>Ayudanos a cumplir el sueño del viaje a Europa probando la mejor pasta artesanal.</p>
+        </section>
+
+        <!-- Sección de Recetas -->
+        <section id="recetas">
+            <h2>Nuestras recetas</h2>
+            <div class="card-container">
+                <!-- Receta 1: Ricota -->
+                <article class="recetas">
+                    <img src="./assets/ricota.jpg" alt="Plato de ravioles de ricota" width="500"> 
+                    <h3>Ravioles de Ricota</h3>
+                    <p>Clásicos ravioles de ricota casera y nuez.</p>
+                    <a href="./pages/ricota.html" target="_blank">Ver receta</a>
+                </article>
+
+                <!-- Receta 2: Espinaca -->
+                <article class="recetas">
+                    <img src="./assets/espinaca.jpg" alt="Ravioles de espinaca" width="500">
+                    <h3>Ravioles de Espinaca</h3>
+                    <p>Finos ravioles de espinaca y parmesano.</p>
+                    <a href="./pages/espinaca.html" target="_blank">Ver receta</a>
+                </article>
+
+                <!-- Receta 3: Carne -->
+                <article class="recetas">
+                    <img src="./assets/carne.jpg" alt="Ravioles de carne" width="500">
+                    <h3>Ravioles de Carne</h3>
+                    <p>Ravioles rellenos de carne braseada al malbec.</p>
+                    <a href="./pages/carne.html" target="_blank">Ver receta</a>
+                </article>
+
+                <!-- Receta 4: Momo (Italianos) -->
+                <article class="recetas">
+                    <img src="./assets/momo_comiendo_gancho_zurdo.jpg" alt="Momo comiendo ravioles" width="500">
+                    <h3>Ravioles Italianos</h3>
+                    <p>Ravioles rellenos de humo a base de fantasmeadas.</p>
+                    <a href="./pages/momo-comiendo.html" target="_blank">Ver receta</a>
+                </article>
+
+                <!-- Receta 5: Peronchos (Polenta) -->
+                <article class="recetas">
+                    <img src="./assets/peron.jpg" alt="Ravioles de polenta" width="500">
+                    <h3>Ravioles Peronchos</h3>
+                    <p>A base de polenta y con sentimiento nacional.</p>
+                    <a href="./pages/peron.html" target="_blank">Ver receta</a>
+                </article>
+            </div>
+
+            <!-- Tabla de Precios -->
+            <h3 id="tabla-productos">Lista de Precios Actualizada</h3>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Tipo de producto</th>
+                        <th>Relleno Principal</th>
+                        <th>Precio (AR$)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ravioles Italianos</td>
+                        <td>Humo de fantasmeadas</td>
+                        <td>$1.200</td>
+                    </tr>
+                    <tr>
+                        <td>Ravioles Clásicos</td>
+                        <td>Ricota / Espinaca</td>
+                        <td>$1.000</td>
+                    </tr>
+                    <tr>
+                        <td>Ravioles Peronchos</td>
+                        <td>Polenta</td>
+                        <td>$800(manñana se devaluan $200)</td>
+                    </tr>
+                    <tr>
+                        <td>Sorrentinos</td>
+                        <td>Jamón y Queso</td>
+                        <td>$1.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección de Compra / Formulario -->
+        <section id="comprar">
+            <h2>Hacer un pedido</h2>
+            <form action="/contact.php" id="formularios" method="POST">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Juan Perez" required />
+                </div>
+                <div>
+                    <label for="tel">Teléfono de contacto:</label>
+                    <input type="tel" id="tel" name="tel" placeholder="2972-XXXXXX" />
+                </div>
+                <div>
+                    <label for="email">Correo electrónico:</label>
+                    <input id="email" name="email" type="email" required />
+                </div>
+                <div>
+                    <label for="fecha">Fecha preferida de entrega:</label>
+                    <input type="datetime-local" id="fecha" name="fecha" />
+                </div>
+                <div>
+                    <label for="archivo">Subir comprobante de seña:</label>
+                    <input type="file" id="archivo" name="archivo" />
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox" name="terminos" required /> Acepto los términos y condiciones
+                    </label>
+                </div>
+                
+                <textarea name="mensaje" id="mensaje" placeholder="¿Alguna indicación especial para el envío?"></textarea>
+                
+                <div>
+                    <select name="relleno" id="relleno">
+                        <option value="">Selecciona tu sabor favorito</option>
+                        <option value="carne">Carne Braseada</option>
+                        <option value="peroncho">Polenta (Peroncho)</option>
+                        <optgroup label="Clásicos">
+                            <option value="ricota">Ricota y Nuez</option>
+                            <option value="verdura">Espinaca y Parmesano</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <input type="submit" value="Confirmar Pedido" />
+            </form>
+            <br>
+            <button type="button">Chat con soporte</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="colum-container">
+            <div class="element-1 logo">
+                <p><strong>Ravioles 2027</strong></p>
+                <p>Ubicados en el corazón de San Martín de los Andes.</p>
+            </div>
+            <div class="element-2">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12197.457175916972!2d-71.3601279258728!3d-40.156442081633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96110f7120aee59d%3A0x4605ff7398dbdbbc!2sMamuschka!5e0!3m2!1ses-419!2sar!4v1777067211333!5m2!1ses-419!2sar"
+                    width="400"
+                    height="250"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+                <address>Av. San Martín 1100, San Martín de los Andes, Neuquén</address>
+            </div>
+            <div class="element-3">
+                <p>Contacto directo:</p>
+                <ul>
+                    <li><a href="#">Whatsapp</a></li>
+                    <li><a href="tel:3644277105">Llamar ahora</a></li>
+                    <li><a href="mailto:halarcon@epet12smandes.edu.ar">Enviar Mail</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="author">
+            <p>Hecho con amor &hearts; | Proyecto Escolar EPET N°12</p>
+            <!-- Tabla de datos estadísticos solicitada -->
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>f</th>
+                        <th>f<sub>r</sub></th>
+                        <th>f<sub>acum</sub></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ventas Ricota</td>
+                        <td>3</td>
+                        <td>0.6</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Ventas Polenta</td>
+                        <td>2</td>
+                        <td>0.4</td>
+                        <td>5</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </footer>
+</body>
+</html>
